@@ -16,3 +16,17 @@
 - 👤 [Explore the creator's projects](https://go.ondev.store/hamer-coder).
 - 🌍 [Create with OMGithub](https://go.ondev.store/).
 <!-- omgithub:readme:end -->
+
+## Suzuki Starroad
+
+A colorful, browser-playable side-scrolling platform game. Guide the cartoon Suzuki from a Japanese highway through a cloud-top route and onto the Moon. Dodge branded traffic and road hazards, collect stars, and keep moving—touching an enemy or falling ends the run.
+
+### Play
+
+Open `index.html` in a modern browser, or serve this folder with any static web server. No build step or dependencies are required.
+
+- **Move:** Left/Right arrows or **A / D**
+- **Jump:** **Space**, **Up**, or **W**
+- **Pause / resume:** **P**
+- Touch buttons are available on small screens.
+
